@@ -1,21 +1,37 @@
+
 ---
 layout: about
 title: Home
 permalink: /
-subtitle: Reserach Scientist,  German Aerospace Center (DLR).
+subtitle: Research Scientist | German Aerospace Center (DLR)
 
 profile:
   align: left
   image: avatar.jpg
-  image_circular: true # crops the image to make it circular
+  image_circular: true
 
-news: true # includes a list of news items
-selected_papers: true # includes a list of papers marked as "selected={true}"
-social: true # includes social icons at the bottom of the page
+news: true
+selected_papers: true
+social: true
 ---
 
-I’m **Johannes**, an aerospace researcher with a deep interest in safety-critical guidance and control methods for complex flight systems. I am a **Research Scientist** at the [Institute of Flight Systems](https://www.dlr.de/en/ft), **German Aerospace Center (DLR)**, where I work on advanced control and optimization methods for aerospace applications. My research focuses on the safe control of nonlinear systems in uncertain environments, with particular emphasis on robust adaptive control methods, control algorithms for state-constrained systems with formal guarantees, multi-agent guidance and control, and optimization-based control architectures.
+I am a Research Scientist at the [Institute of Flight Systems](https://www.dlr.de/en/ft) of the German Aerospace Center (DLR), where I have been working since 2019. My research lies at the intersection of control theory, optimization, and autonomous systems, with a particular focus on aerospace applications.
 
-During my research at DLR, I had the opportunity to visit the [AAC-Lab](http://aaclab.mit.edu/index.php) at the **Massachusetts Institute of Technology (MIT), USA**, in 2022–23, where I worked with **Dr. Annaswamy** on control barrier functions for safety-critical and adaptive flight control systems. In 2024, I also joined the [Control Group](https://eng.ox.ac.uk/control/) at the **University of Oxford, UK**, where I worked with **Dr. Jack Umenberger** on robust online optimization algorithms for dynamical systems operating under uncertainty.
+My research aims to develop control and decision-making methods that enable autonomous systems to operate safely and reliably under uncertainty. I am particularly interested in combining nonlinear control, optimization, adaptation, and learning with formal guarantees on safety, stability, and robustness.
 
-Before joining DLR, I completed an **M.Sc.** in **Autonomous Vehicle Dynamics and Control** at **Cranfield University, UK**, where I worked on flight control for eVTOL air taxis, including projects in collaboration with **Rolls-Royce** in the UK and at the **Korea Advanced Institute of Science and Technology (KAIST), South Korea**. Prior to that, I earned a **B.Eng.** in **Aerospace Engineering** from the **University of Applied Sciences Aachen, Germany**.
+## Research Interests
+
+- **Safety-Critical Control:** Constrained dynamical systems and formal safety guarantees.
+- **Robust, Adaptive, and Learning-Based Control:** Control of dynamical systems operating under model and environmental uncertainties.
+- **Cooperative Autonomous Systems:** Distributed control, multi-agent coordination, and decision-making.
+- **Flight Dynamics and Control:** Nonlinear flight control, flight envelope protection, and control allocation for advanced aerospace systems.
+
+## Academic Background
+
+As part of my research activities at DLR, I pursued my PhD in cooperation with Technische Universität Braunschweig, focusing on nonlinear flight control for overactuated and highly uncertain hypersonic flight systems.
+
+During my doctoral research, I worked with Dr. Anuradha M. Annaswamy at the [Active-Adaptive Control Laboratory](https://aaclab.mit.edu/) at the Massachusetts Institute of Technology (MIT) in 2022–2023 and with Dr. Jack Umenberger as a Visiting PhD Student at the University of Oxford in 2024. These research stays focused on adaptive control, safety-critical control, and robust online optimization.
+
+I received my M.Sc. in Autonomous Vehicle Dynamics and Control from Cranfield University, United Kingdom, and my B.Eng. in Aerospace Engineering from FH Aachen, Germany.
+
+
