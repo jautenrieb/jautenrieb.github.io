@@ -5,7 +5,7 @@ permalink: /
 subtitle: "Research Scientist | German Aerospace Center (DLR)"
 
 profile:
-  align: left
+  align: right
   image: avatar.jpg
   image_circular: true
 
