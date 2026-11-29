@@ -1,9 +1,8 @@
-
 ---
 layout: about
 title: Home
 permalink: /
-subtitle: Research Scientist | German Aerospace Center (DLR)
+subtitle: "Research Scientist | German Aerospace Center (DLR)"
 
 profile:
   align: left
@@ -33,5 +32,3 @@ As part of my research activities at DLR, I pursued my PhD in cooperation with T
 During my doctoral research, I worked with Dr. Anuradha M. Annaswamy at the [Active-Adaptive Control Laboratory](https://aaclab.mit.edu/) at the Massachusetts Institute of Technology (MIT) in 2022–2023 and with Dr. Jack Umenberger as a Visiting PhD Student at the University of Oxford in 2024. These research stays focused on adaptive control, safety-critical control, and robust online optimization.
 
 I received my M.Sc. in Autonomous Vehicle Dynamics and Control from Cranfield University, United Kingdom, and my B.Eng. in Aerospace Engineering from FH Aachen, Germany.
-
-
