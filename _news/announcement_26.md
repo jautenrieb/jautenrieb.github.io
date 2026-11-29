@@ -1,7 +1,7 @@
 ---
 layout: post
-date: 2026-03-15 15:59:00-0400
+date: 2026-06-30 15:59:00-0400
 inline: true
 related_posts: false
 ---
-Our manuscript, [Robust Safety Filters for Lipschitz-Bounded Adaptive Closed-Loop Systems with Structured Uncertainties](https://arxiv.org/abs/2603.14403), is now available as a pre-print on arXiv.
+Our paper, [Robust Safety Filters for Lipschitz-Bounded Adaptive Closed-Loop Systems with Structured Uncertainties](https://doi.org/10.1109/LCSYS.2026.3706447), is now published in IEEE Control Systems Letters (L-CSS).

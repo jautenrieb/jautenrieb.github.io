@@ -1,7 +1,7 @@
 ---
 layout: post
-date: 2026-02-25 15:59:00-0400
+date: 2026-06-19 15:59:00-0400
 inline: true
 related_posts: false
 ---
-The manuscript, [Robust Adaptive Sliding-Mode Control for Damaged Fixed-Wing UAVs](https://arxiv.org/abs/2602.17504), is now available as a pre-print on arXiv.
+Our paper, [Robust Adaptive Sliding-Mode Control for Damaged Fixed-Wing UAVs](https://doi.org/10.1109/ICUAS69441.2026.11598662), is now published in the proceedings of the 2026 International Conference on Unmanned Aircraft Systems (ICUAS).
