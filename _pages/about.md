@@ -27,8 +27,8 @@ My research aims to develop control and decision-making methods that enable auto
 
 ## Academic Background
 
-As part of my research activities at DLR, I pursued my PhD in cooperation with Technische Universität Braunschweig, focusing on nonlinear flight control for overactuated and highly uncertain hypersonic flight systems.
+As part of my research activities at DLR, I pursued my PhD in cooperation with Technical University of Braunschweig, focusing on nonlinear flight control for overactuated and highly uncertain hypersonic flight systems.
 
 During my doctoral research, I worked with [Dr. Anuradha M. Annaswamy](https://meche.mit.edu/people/faculty/aanna%40mit.edu) at the Active-Adaptive Control Laboratory at the Massachusetts Institute of Technology (MIT), USA, in 2022–2023, focusing on control barrier functions for safety-critical and adaptive flight control systems. In 2024, I joined the [Control Group](https://eng.ox.ac.uk/control/) at the University of Oxford, UK, as a Visiting PhD Student, where I worked with Dr. Jack Umenberger on robust online optimization algorithms for dynamical systems operating under uncertainty.
 
-I received my M.Sc. in Autonomous Vehicle Dynamics and Control from Cranfield University, United Kingdom, and my B.Eng. in Aerospace Engineering from FH Aachen, Germany.
+I received my M.Sc. in Autonomous Vehicle Dynamics and Control from Cranfield University, United Kingdom, and my B.Eng. in Aerospace Engineering from Aachen University of Applied Sciences, Germany.
